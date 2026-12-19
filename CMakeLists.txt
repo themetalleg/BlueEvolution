@@ -4,7 +4,7 @@ cmake_minimum_required(VERSION 3.15)
 cmake_policy(VERSION 3.15)
 
 project(evolution
-	VERSION 3.62.1
+	VERSION 3.62.2
 	LANGUAGES C)
 set(BLUEEVOLUTION_VERSION "0.2.17" CACHE STRING "BlueEvolution release version")
 set(BLUEEVOLUTION_APPLICATION_NAME "BlueEvolution" CACHE STRING "BlueEvolution channel display name")
