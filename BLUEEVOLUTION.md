@@ -29,10 +29,10 @@ An in-app GitHub update checker, signed update metadata and a stable release are
 ## Upstream Baseline
 
 - Repository: [GNOME Evolution](https://gitlab.gnome.org/GNOME/evolution)
-- Stable release: `3.62.1`
-- Release commit: `240f9f320afee6601682748f39dca84f007dd0e5`
-- Evolution Data Server: `3.62.1` (`ae37a0c718d3f976d1961c610437c4d1f27ba6e3`)
-- Evolution EWS: `3.62.1` (`2fdc17db2005eaea388ee51a41539522d3a71714`)
+- Stable release: `3.62.2`
+- Release commit: `d0f083cc54276d86225736ff3d1d1acccb18c935`
+- Evolution Data Server: `3.62.2` (`4219d02746c402f1d91c6bc7944995265047704d`)
+- Evolution EWS: `3.62.2` (`eec7c81518c1145125d43094d6607def29516171`)
 - Toolkit/build system: GTK 3 and CMake
 - Required companion libraries include Evolution Data Server at the same release, WebKitGTK 2.40 or newer, and the GNOME development libraries listed in the upstream README.
 
